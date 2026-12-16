@@ -23,7 +23,7 @@ export default function ReportPage() {
       <Link href="/" className="back-link">← Back to incident reports</Link>
       <div style={{ marginBottom: 32 }}>
         <div className="eyebrow">Community reporting</div>
-        <h1 style={{ font: "800 38px 'Syne', sans-serif", letterSpacing: "-1px", margin: "12px 0 10px" }}>Submit an incident report</h1>
+        <h1 style={{ font: "800 38px Georgia, serif", letterSpacing: "-1px", margin: "12px 0 10px" }}>Submit an incident report</h1>
         <p style={{ color: "var(--muted)", fontSize: 15, maxWidth: 560 }}>Provide accurate information. You may submit without signing in — your identity will not be displayed publicly.</p>
       </div>
 

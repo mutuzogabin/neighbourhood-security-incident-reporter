@@ -53,7 +53,7 @@ export default function DetailPage() {
             <span className={`pill ${item.status}`}>{item.status}</span>
           </div>
         </div>
-        <h1 style={{ font: "800 30px 'Syne', sans-serif", letterSpacing: "-0.5px", marginBottom: 8 }}>{item.location}</h1>
+        <h1 style={{ font: "800 30px Georgia, serif", letterSpacing: "-0.5px", marginBottom: 8 }}>{item.location}</h1>
         <div className="detail-meta">
           <div className="detail-meta-item"><strong>Incident time</strong>{new Date(item.incident_time).toLocaleString()}</div>
           <div className="detail-meta-item"><strong>Reported on</strong>{new Date(item.created_at).toLocaleString()}</div>

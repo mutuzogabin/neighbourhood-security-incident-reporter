@@ -44,12 +44,12 @@ export default function ProfilePage() {
       <Link href="/" className="back-link">← Back to incidents</Link>
       <div style={{ marginBottom: 32 }}>
         <div className="eyebrow">Account</div>
-        <h1 style={{ font: "800 38px 'Syne', sans-serif", letterSpacing: "-1px", margin: "12px 0 10px" }}>Your profile</h1>
+        <h1 style={{ font: "800 38px Georgia, serif", letterSpacing: "-1px", margin: "12px 0 10px" }}>Your profile</h1>
         <p style={{ color: "var(--muted)", fontSize: 15 }}>Update your email address or password below.</p>
       </div>
       <div className="panel">
         <div style={{ display: "flex", alignItems: "center", gap: 14, padding: "16px 0 24px", borderBottom: "1px solid var(--line)", marginBottom: 24 }}>
-          <div style={{ width: 48, height: 48, borderRadius: "50%", background: "var(--primary-light)", display: "flex", alignItems: "center", justifyContent: "center", font: "700 18px 'Syne', sans-serif", color: "var(--primary)" }}>
+          <div style={{ width: 48, height: 48, borderRadius: "50%", background: "var(--primary-light)", display: "flex", alignItems: "center", justifyContent: "center", font: "700 18px Georgia, serif", color: "var(--primary)" }}>
             {user.email?.[0]?.toUpperCase()}
           </div>
           <div>
